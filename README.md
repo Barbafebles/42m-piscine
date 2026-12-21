@@ -1,24 +1,28 @@
 # Piscine de 42 Madrid
 
-Colección de ejercicios formativos en C, organizados por módulo (`C00` a `C06`) y ejercicio (`ex00`, `ex01`, etc.). Reflejan mi aprendizaje inicial; no son una aplicación única ni experiencia profesional.
+Mis primeros ejercicios en C, de la *piscine* de 42 Madrid (febrero de 2023): la prueba de acceso, un mes intensivo resolviendo ejercicios y revisando código con otras personas.
+
+Los proyectos que hice después están en [42-course](https://github.com/Barbafebles/42-course).
 
 ## Contenido
 
-Se practican salida básica, punteros, arrays, cadenas, conversiones, recursión y argumentos de programas. El estado de evaluación de cada ejercicio no está documentado aquí.
+| Módulo | Qué se practica |
+| --- | --- |
+| `C00` | Escribir en pantalla, bucles y combinaciones |
+| `C01` | Punteros y arrays |
+| `C02` | Copiar, comprobar y transformar cadenas |
+| `C03` | Comparar, unir y buscar cadenas |
+| `C04` | Conversión entre texto y números, bases |
+| `C05` | Iteración y recursión: factorial, potencias, primos |
+| `C06` | Argumentos de un programa |
 
-## Compilar un ejercicio
+## Uso
 
-Con un compilador C, desde la raíz:
+Cada ejercicio es independiente. Los de `C06` son programas completos:
 
 ```sh
-cc -Wall -Wextra -Werror -c C01/ex06/ft_strlen.c -o /tmp/ft_strlen.o
+cc C06/ex01/ft_print_params.c -o print_params
+./print_params hola 42
 ```
 
-Ese comando genera un objeto; para ejecutar una función sin `main` hace falta un programa de prueba propio. Algunos ejercicios de C06 incluyen su propio `main` y se compilan individualmente:
-
-```sh
-cc -Wall -Wextra -Werror C06/ex01/ft_print_params.c -o /tmp/print_params
-/tmp/print_params uno dos
-```
-
-No compilar todos los ejercicios juntos: repiten nombres de funciones y varios contienen `main`.
+El resto son funciones sueltas: para probarlas, compílalas junto a un archivo con tu propio `main`.
